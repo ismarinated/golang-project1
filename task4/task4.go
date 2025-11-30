@@ -51,7 +51,7 @@ func to_lower(line string) string {
 	runes := []rune(line)
 
 	for i := 0; i < len(runes); i++ {
-		if runes[i] >= 'A' && runes[i] <= 'Z' { runes[i] = runes[i] + ('A' - 'a') }
+		if runes[i] >= 'A' && runes[i] <= 'Z' { runes[i] = runes[i] + ('a' - 'A') }
 	}
 
 	return string(runes)
